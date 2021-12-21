@@ -1,6 +1,9 @@
 # Task 1: JVE In-Memory Model
 
 # Task 2: Grabage Collection algorithm
+> How to identify the object as "Garbage"
+> Typical Grabage Collection algorithm, What's the different of these algorithm?
+> Typical Gabage collector
 
 # TASK 3: SQL
 Table name: 
