@@ -1,4 +1,11 @@
-# Task 1: JVE In-Memory Model
+# Task 1: JavaScript perfermence optimization method
+
+What's the different of this follow two code, why?
+> for (var i = 0; i <=imgs.length; i++){
+  }
+> var length = imags.length;
+  for (var i = 0; i <=length; i++){
+  }
 
 # Task 2: Grabage Collection algorithm
 > How to identify the object as "Garbage"
