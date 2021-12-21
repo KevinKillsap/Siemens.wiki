@@ -1,4 +1,4 @@
-# Task 1: JavaScript perfermence optimization method
+### Task 1: JavaScript perfermence optimization method
 
 What's the different of this follow two code, why?
 > for (var i = 0; i <=imgs.length; i++){
@@ -7,12 +7,12 @@ What's the different of this follow two code, why?
   for (var i = 0; i <=length; i++){
   }
 
-# Task 2: Grabage Collection algorithm
+### Task 2: Grabage Collection algorithm
 > How to identify the object as "Garbage"
 > Typical Grabage Collection algorithm, What's the different of these algorithm?
 > Typical Gabage collector
 
-# TASK 3: SQL
+### TASK 3: SQL
 Table name: 
 Customer Customer_ID Country Industry 
 C1 DE Automotive 
